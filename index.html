@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://rpc.testnet-chain.genlayer.com; script-src 'self'; style-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Search GenLayer Testnet blocks, L2 receipts, consensus transactions, addresses and validators on Clarke and Bradbury Phase 3.">
+<title>GenLayer Explorer · Testnet</title>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.mjs"></script>
+</head>
+<body>
+<header><div class="wrap top">
+<a href="#home" class="brand"><img alt="" width="34" height="34" src="mark.svg">GenLayer <strong>Explorer</strong></a>
+<nav id="nav" aria-label="Explore"></nav>
+<div class="actions"><button id="language" class="soft" type="button">TR</button><a class="outline" href="https://github.com/eser07/genlayer-explorer" rel="noopener noreferrer" id="source">GitHub ↗</a></div>
+</div></header>
+<main class="wrap">
+<section id="hero">
+<div class="intro"><span class="eyebrow"><span class="dot"></span> <span id="network">L2 · CHAIN 4221</span></span>
+<h1>GenLayer Testnet</h1></div>
+<form id="search" role="search">
+<span id="glass"></span><input id="query" type="search" aria-label="Search" placeholder="Block, transaction hash, GenLayer ID or address" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="98" required>
+<button type="submit" id="go">Search</button>
+</form>
+<div id="examples"></div>
+</section>
+<p id="warning" role="alert" hidden></p>
+<div id="bar" class="spread"></div>
+<div id="screen" aria-busy="true"><noscript>Enable JavaScript to read GenLayer Testnet.</noscript></div>
+<div id="notice" role="status" aria-live="polite"></div>
+</main>
+<footer class="wrap"><span id="foot"></span><a href="https://docs.genlayer.com/developers/networks" id="docs" rel="noopener noreferrer">Network docs ↗</a></footer>
+</body></html>
